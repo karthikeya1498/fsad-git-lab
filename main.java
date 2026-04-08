@@ -1,8 +1,11 @@
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Hello FSAD Lab - Feature Update");
+        System.out.println("Hello FSAD Lab - Final Version");
 
-        // Feature added
+        // Feature
         System.out.println("New feature added successfully!");
+
+        // Bug Fix
+        System.out.println("Bug fixed successfully!");
     }
-}[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[B[B[B[C
+}
